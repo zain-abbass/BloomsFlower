@@ -1,0 +1,6 @@
+{
+  "name": "BLOOMS FLOWER",
+  "description": "Luxury florist, gifting, and wedding event decoration in Daska, Punjab, Pakistan. Making Every Moment Bloom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /admin/
+Disallow: /cart
+Disallow: /checkout
+
+# Replace YOUR-DOMAIN.com with your live production domain after deployment
+Sitemap: https://YOUR-DOMAIN.com/sitemap.xml
